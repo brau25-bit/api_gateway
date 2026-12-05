@@ -12,7 +12,7 @@ server.use(requestLogger);
 
 server.use(cors());
 
-server.use('/api/v1/manga-library', apiRouter);
+server.use('/api/v1/download', apiRouter);
 
 server.use('/api/v1/scraping', mangaRouter);
 
