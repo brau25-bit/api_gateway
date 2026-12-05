@@ -11,10 +11,6 @@ export class ProxyClient {
     }
 
     proxyWeb(req: Request, res: Response){
-        console.log("method:", req.method);
-        console.log("originalUrl:", req.originalUrl);
-        console.log("url:", req.url);
-        
         this.proxy.web(req, res, {
             target: this.target
         })

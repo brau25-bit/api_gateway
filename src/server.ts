@@ -4,8 +4,11 @@ import 'dotenv/config'
 
 import mangaRouter from "./routes/scraping.routes.js";
 import apiRouter from "./routes/manga.routes.js";
+import { requestLogger } from "./middleware/request.logger.js";
 
 const server: Express = express();
+
+server.use(requestLogger);
 
 server.use(cors());
 

@@ -6,7 +6,7 @@ RUN corepack enable
 
 COPY package.json pnpm-lock.yaml tsconfig.json ./
 
-RUN pnpm install --frozen-lockfile
+RUN pnpm install 5 --frozen-lockfile
 
 COPY src ./src
 
